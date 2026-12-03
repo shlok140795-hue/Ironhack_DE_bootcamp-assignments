@@ -1,0 +1,34 @@
+
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated data
+data/input/
+data/landing/
+data/processed/
+data/archive/
+data/failed/
+data/nifi_inbox/
+*.parquet
+
+# Airflow
+airflow/logs/
+airflow/config/
+airflow/.env
+
+# NiFi installation
+nifi/nifi-*/
+
+# Temporary files
+*.tmp
+*.bak
+
+python/pyspark_error.txt
